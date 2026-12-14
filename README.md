@@ -36,12 +36,12 @@ Open .env.dev in your favourite editor and change the following lines
 
 ```
 DEBUG=1
-SECRET_KEY=lazypasswordsaretheshortestthestrongestseemtobealongstringmorethan256charctors!
+SECRET_KEY=change-me-to-a-long-random-string
 DJANGO_ALLOWED_HOSTS=localhost 127.0.0.1 [::1] localhost:3000 192.168.50.106
 SQL_ENGINE=django.db.backends.postgresql
 SQL_DATABASE=backend_dev
-SQL_USER=backend
-SQL_PASSWORD=backend
+SQL_USER=change-me
+SQL_PASSWORD=change-me
 SQL_HOST=db
 SQL_PORT=5432
 DATABASE=backend
