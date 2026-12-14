@@ -25,7 +25,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/4.2/howto/deployment/checklist/
 
-SECRET_KEY = os.environ.get("SECRET_KEY", "Are you talking to me!")
+SECRET_KEY = os.environ["SECRET_KEY"]
 
 DEBUG = bool(os.environ.get("DEBUG", default=0))
 
@@ -202,12 +202,12 @@ EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
 EMAIL_HOST = "smtp.gmail.com"
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
-EMAIL_HOST_USER = "django.python.pro@gmail.com"
-EMAIL_HOST_PASSWORD = "zeaf ntgi bilp olil"
+EMAIL_HOST_USER = os.environ.get("EMAIL_HOST_USER", "")
+EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD", "")
 
 
-SOCIAL_AUTH_GOOGLE_OAUTH2_KEY = "632715967542-1f36u8skhqnqkr5b3eng31qq7kgcrcbd.apps.googleusercontent.com"
-SOCIAL_AUTH_GOOGLE_OAUTH2_SECRET = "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"
+SOCIAL_AUTH_GOOGLE_OAUTH2_KEY = os.environ.get("GOOGLE_OAUTH2_KEY", "")
+SOCIAL_AUTH_GOOGLE_OAUTH2_SECRET = os.environ.get("GOOGLE_OAUTH2_SECRET", "")
   
 #or any other page 
 ACCOUNT_LOGOUT_REDIRECT_URL ="/accounts/login/" 
